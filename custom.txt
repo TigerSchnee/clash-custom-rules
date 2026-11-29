@@ -248,6 +248,7 @@ payload:
   - '+.servarr.com'
   - '+.assrt.net' #射手网
   - '+.kxcdn.com' #WizTree
+  - 'dl.modulus.top' #蓝色星原画面工具箱
 #JMComic
   - '+.cdnaspa.vip'
   - '+.cdnaspa.club'
