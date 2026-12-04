@@ -166,6 +166,8 @@ payload:
   - '+.truekex.com'
   - '+.nexon.com'
   - '+.nikke-en.com'
+  - '+.nikke-jp.com'
+  - '+.nikke-kr.com'
   - '+.videopress.com'
   - '+.analog.com'
   - '+.forum.gamer.com.tw'
