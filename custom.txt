@@ -252,6 +252,7 @@ payload:
   - '+.kxcdn.com' #WizTree
   - 'dl.modulus.top' #蓝色星原画面工具箱
   - '+.signalrgb.com' #SignalRGB
+  - 'update.hwdns.net' #Clash-Verge-Rev
 #JMComic
   - '+.cdnaspa.vip'
   - '+.cdnaspa.club'
